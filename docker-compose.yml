@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: internnexus-postgres
+    environment:
+      POSTGRES_USER: internnexus
+      POSTGRES_PASSWORD: internnexus
+      POSTGRES_DB: internnexus
+    ports:
+      - "5432:5432"
+    volumes:
+      - internnexus_pg:/var/lib/postgresql/data
+
+volumes:
+  internnexus_pg:

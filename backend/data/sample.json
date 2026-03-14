@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Product Intern",
+    "company": "Flowpad",
+    "location": "Singapore",
+    "stipend": "SGD 1000/month",
+    "posted_date": "2026-03-09",
+    "source": "Company Site",
+    "application_url": "https://example.com/apply/4",
+    "description": "Support product discovery and user research."
+  },
+  {
+    "title": "UX Design Intern",
+    "company": "StudioKite",
+    "location": "Singapore",
+    "stipend": "Paid",
+    "posted_date": "2026-03-11",
+    "source": "LinkedIn",
+    "application_url": "https://example.com/apply/5",
+    "description": "Create wireframes and prototypes for mobile apps."
+  }
+]

@@ -1,0 +1,4 @@
+title,company,location,category,major,stipend,stipend_type,posted_date,source,application_url,description,is_remote
+Software Engineer Intern,TechNova,Singapore,Engineering,Computer Science,SGD 1200/month,paid,2026-03-10,LinkedIn,https://example.com/apply/1,Build backend services in Python and PostgreSQL,false
+Marketing Intern,Brandify,Singapore,Marketing,Business,Unpaid,unpaid,2026-03-08,Indeed,https://example.com/apply/2,Assist with social media campaigns and content creation,false
+Data Science Intern,DataWave,Remote,Engineering,Computer Science,SGD 1500/month,paid,2026-03-12,Company Site,https://example.com/apply/3,Work on ML models and analytics,true
